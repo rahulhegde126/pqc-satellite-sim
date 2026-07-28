@@ -1,0 +1,32 @@
+{
+  "sat-node.isrolab.local": {
+    "ip": "192.168.10.10",
+    "ttl": 300,
+    "rrsig": "162f3ec7c0eedf68fb8a21b432c7b8f27665e0156e56f4c129dca867b42b4893",
+    "signed": 1785128777
+  },
+  "gnd-station.isrolab.local": {
+    "ip": "192.168.10.20",
+    "ttl": 300,
+    "rrsig": "b93f5a3f64937cedb2e16b127bc99c9d6128e6ae02bcd360f5e183dd66604251",
+    "signed": 1785128777
+  },
+  "mcc.isrolab.local": {
+    "ip": "192.168.10.30",
+    "ttl": 300,
+    "rrsig": "0041c70951c144c7f3bf212e4321d392b555f5e95213e4f0ccbb16a2d95306a7",
+    "signed": 1785128777
+  },
+  "keyserver.isrolab.local": {
+    "ip": "192.168.10.40",
+    "ttl": 300,
+    "rrsig": "2fa6a8f8ee3f5c38b98ea84f46fe1ed055fa724df138765f7f441ed8e5958e68",
+    "signed": 1785128777
+  },
+  "dns.isrolab.local": {
+    "ip": "192.168.10.50",
+    "ttl": 300,
+    "rrsig": "2047da3c8bdc509d793fc88a24e80881f6c891d7177ca25cceb92bfba5a63722",
+    "signed": 1785128777
+  }
+}
